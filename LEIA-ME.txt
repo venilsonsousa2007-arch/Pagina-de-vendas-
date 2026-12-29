@@ -1,0 +1,6 @@
+F2 | 1K por Dia Global (quiz)
+index.html, assets/ e img/: envie a pasta inteira para a hospedagem (vercel.json incluso).
+Para abrir no computador, use um servidor local (ex.: python3 -m http.server).
+Checkout: https://pay.hubla.com.br/ltjkQVsnXq90vFZ6NSsc
+Rastreamento no código: GTM-PRW83KNH (troque ou remova se não for o seu).
+A fonte do Google é carregada pela internet.
